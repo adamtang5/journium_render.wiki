@@ -81,7 +81,7 @@ storyId | integer | not null
 * `tagId` references `Tags` table
 * `storyId` references `Stories` table
 
-## `comments`
+## `Comments`
 
 column name | data type | details
 --- | --- | ---
