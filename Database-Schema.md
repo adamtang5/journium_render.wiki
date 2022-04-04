@@ -10,14 +10,12 @@ column name | data type | details
 --- | --- | ---
 id | integer | not null, primary key
 name | string (30) | not null
-imageUrl | string | 
 
 ## `Users`
 
 column name | data type | details
 --- | --- | ---
 id | integer | not null, primary key
-username | string (30) | not null
 email | string (50) | not null, unique
 hashedPassword | binary string | not null
 displayName | string (30) | not null
