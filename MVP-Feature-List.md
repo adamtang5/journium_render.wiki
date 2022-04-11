@@ -22,24 +22,3 @@ Jounium, a Medium clone, is a website for users to write and share stories about
 * Logged in users can edit and delete their own comments.
 * All users can view comments on stories.
 
-
-## Future Development
-
-## 5. Likes
-* Logged in users can like and unlike stories.
-* All users can see how many likes a story has.
-
-
-## 6. Search for Stories
-* Anyone can search for stories.
-
-
-## 7. Production README
-* Brief explanation of what the app is and does.
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
